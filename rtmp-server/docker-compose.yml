@@ -1,0 +1,8 @@
+version: "3.8"
+
+services:
+  rtmp-server:
+    image: alfg/nginx-rtmp
+    ports:
+      - "1935:1935" # RTMP
+      - "8080:80" # HTTP HLS 플레이어용
